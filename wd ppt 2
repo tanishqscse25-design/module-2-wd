@@ -1,0 +1,145 @@
+<html>
+<head> content="width=device-width, initial-scale=1.0">
+<title>TechFront 2024</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #fff;
+}
+header {
+  background: #020617;
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+button {
+  padding: 10px 20px;
+  background: #3b82f6;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+section {
+  padding: 40px 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+.hero {
+  text-align: center;
+}
+.hero h2 {
+  font-size: 2rem;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th, .table td {
+  border: 1px solid #334155;
+  padding: 10px;
+  text-align: center;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+.pricing {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+.price-box {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+form input, form select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  border: none;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+</style>
+</head>
+<body><header>
+  <h1>TechFront 2024</h1>
+  <button>Register Now</button>
+</header><section class="hero">
+  <h2>Innovate. Connect. Inspire.</h2>
+  <p>November 14–16 · San Francisco</p>
+  <p>The premier gathering for builders, thinkers, and leaders shaping the next decade of technology.</p>
+</section><section>
+  <h2>Conference Agenda</h2>
+  <table class="table">
+    <tr>
+      <th>Time</th>
+      <th>Day 1</th>
+      <th>Day 2</th>
+      <th>Day 3</th>
+    </tr>
+    <tr>
+      <td>9:00 AM</td>
+      <td>Opening Keynote</td>
+      <td>AI Panel</td>
+      <td>Build with AI</td>
+    </tr>
+    <tr>
+      <td>11:00 AM</td>
+      <td>Startup Pitch</td>
+      <td>Web3</td>
+      <td>Scaling Systems</td>
+    </tr>
+    <tr>
+      <td>1:00 PM</td>
+      <td>Networking Lunch</td>
+      <td>Networking Lunch</td>
+      <td>Networking Lunch</td>
+    </tr>
+  </table>
+</section><section>
+  <h2>Speakers</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Dr. Aisha Patel</h3>
+      <p>Chief AI Officer, NeuralCore</p>
+    </div>
+    <div class="card">
+      <h3>Marcus Chen</h3>
+      <p>CEO, Stackify</p>
+    </div>
+    <div class="card">
+      <h3>Leila Moussavi</h3>
+      <p>VP Engineering, SecureOps</p>
+    </div>
+    <div class="card">
+      <h3>James Okafor</h3>
+      <p>Partner, Horizon Ventures</p>
+    </div>
+  </div>
+</section><section>
+  <h2>Pricing</h2>
+  <div class="pricing">
+    <div class="price-box">
+      <h3>General</h3>
+      <p>$299</p>
+    </div>
+    <div class="price
